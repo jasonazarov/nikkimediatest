@@ -57,9 +57,9 @@ const I = {
 /** Echte Kampagnen von nikkimedia.co (Case Studies dort), Werte wie dort angegeben. */
 const SHOWCASE = [
   { handle: 'dindrop7', img: '/img/cases/dindrop7-DbLpapmA_Bw.jpg', views: 'über 100 Mio.', niche: 'Creator-Brand' },
-  { handle: 'max_tornow_business', img: '/img/cases/max_tornow_business-DCHhYijJK4b.jpg', views: '31,4 Mio.', niche: 'Business-Mentor' },
   { handle: 'caspianbluecaviar', img: '/img/cases/caspianbluecaviar-DMzr3__qHsw.jpg', views: 'über 40 Mio.', niche: 'Luxus-Food' },
   { handle: 'levantine_istanbul', img: '/img/cases/levantine_istanbul-DBQxgMHAw1U.jpg', views: '3 Mio.', niche: 'Gastronomie' },
+  { handle: 'panperium', img: '/img/cases/panperium-DZvEvMPNa15.jpg', views: 'rund 450 Tsd.', niche: 'Luxury-Lifestyle' },
 ]
 
 const euro = (n: number) => `${Math.round(n).toLocaleString('de-DE')} €`

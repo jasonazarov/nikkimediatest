@@ -50,7 +50,7 @@ Clips, die keine Reichweite bringen, kosten nichts. Das ist der große Vorteil g
 
 ## Ergebnisse von Massen-Distribution
 
-Unsere größten Ergebnisse sind durch Masse entstanden: DinDrop über 100 Mio. organische Views, Max Tornow 70 Mio., Caspian Blue Caviar über 40 Mio. Alle Zahlen stehen in den [Case Studies](/#case-studies).
+Unsere größten Ergebnisse sind durch Masse entstanden: DinDrop über 100 Mio. organische Views, Caspian Blue Caviar über 40 Mio. Alle Zahlen stehen in den [Case Studies](/#case-studies).
 
 ## Für wen eignet sich Distribution in Masse?
 

@@ -56,7 +56,7 @@ Virale Clips laufen weiter. Ein Reel, das während der Kampagne 1 Mio. Views err
 
 ## Ein Blick auf die Ergebnisse
 
-Mit genau diesem Ablauf entstanden unter anderem über 100 Mio. organische Views für DinDrop, 70 Mio. für Max Tornow und über 40 Mio. für Caspian Blue Caviar. Levantine Istanbul wuchs von 0 auf 70.000 Follower.
+Mit genau diesem Ablauf entstanden unter anderem über 100 Mio. organische Views für DinDrop und über 40 Mio. für Caspian Blue Caviar. Levantine Istanbul wuchs von 0 auf 70.000 Follower.
 
 ## Fazit
 

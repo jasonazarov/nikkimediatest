@@ -21,19 +21,19 @@ x(`INSERT INTO post_metrics (post_id,account_id,deliverable_id,project_id,platfo
   // Genau die Angaben des Auftraggebers, nichts geschätzt.
   const known = showcaseClips().filter((c) => c.views !== null).map((c) => [c.reel, c.views, c.handle])
   assert.deepEqual(known, [
-    ['DRSI7B3CI1M', 35_400_000, 'dindrop7'], ['C1xEPryiQ4t', 13_100_000, 'max_tornow_business'], ['DNF5zC7o66_', 11_600_000, 'dindrop7'],
-    ['DKZ-ra1qDiR', 6_400_000, 'caspianbluecaviar'], ['C0hXUyfixJt', 821_000, null], ['DY77rgqAHmj', 500_000, 'dindrop7'],
+    ['DRSI7B3CI1M', 35_400_000, 'dindrop7'], ['DNF5zC7o66_', 11_600_000, 'dindrop7'],
+    ['DKZ-ra1qDiR', 6_400_000, 'caspianbluecaviar'], ['DY77rgqAHmj', 500_000, 'dindrop7'],
     ['DaIZcxnqCPw', 475_000, 'caspianbluecaviar']])
   assert.ok(showcaseClips().every((c) => c.likes === 0 && c.comments === 0 && c.shares === 0))
   console.log('✓ Views je Reel genau wie angegeben, keine geschätzten Likes oder Shares')
 
   // Veröffentlichungstag aus dem Shortcode
   assert.equal(new Date(publishedAtOf('DRSI7B3CI1M') * 1000).toISOString().slice(0, 10), '2025-11-20')
-  assert.equal(new Date(publishedAtOf('C0hXUyfixJt') * 1000).toISOString().slice(0, 10), '2023-12-06')
+  assert.equal(new Date(publishedAtOf('DKZ-ra1qDiR') * 1000).toISOString().slice(0, 10), '2025-06-02')
   console.log('✓ Veröffentlichungstag aus dem Instagram-Link')
 
   assert.deepEqual(showcaseCampaigns().map((c) => [c.name, c.views]), [
-    ['DinDrop', 100_000_000], ['Max Tornow', 70_000_000], ['Caspian Blue', 40_000_000], ['Levantine Istanbul', 3_000_000], ['Panperium', 450_000]])
+    ['DinDrop', 100_000_000], ['Caspian Blue', 40_000_000], ['Levantine Istanbul', 3_000_000], ['Panperium', 450_000]])
   const din = showcaseCampaign('usecase-dindrop')!
   assert.deepEqual(din.clips.slice(0, 3).map((c) => c.views), [35_400_000, 11_600_000, 500_000])
   assert.ok(din.clips.slice(3).every((c) => c.views === -1))
@@ -45,9 +45,9 @@ x(`INSERT INTO post_metrics (post_id,account_id,deliverable_id,project_id,platfo
   assert.ok(showsShowcase(demo) && !showsShowcase(real) && !showsShowcase({ role: 'customer', demo: 1 }))
 
   const a = await viewsAnalyticsFor(env, demo)
-  assert.equal(a.total, 213_451_000)
-  assert.deepEqual(a.top.map((t) => t.name), ['DinDrop', 'Max Tornow', 'Caspian Blue', 'Levantine Istanbul', 'Panperium', 'Eigene Demo'])
-  assert.equal(a.series.at(-1)?.views, 213_451_000)
+  assert.equal(a.total, 143_451_000)
+  assert.deepEqual(a.top.map((t) => t.name), ['DinDrop', 'Caspian Blue', 'Levantine Istanbul', 'Panperium', 'Eigene Demo'])
+  assert.equal(a.series.at(-1)?.views, 143_451_000)
   assert.equal(a.platforms[0].platform, 'instagram')
   // Freigegebener Verlauf: 7 Tage genau 732.431 (+ eigene Kampagne der Demo: 0 in diesem Zeitraum), gleichmäßig steigend
   const sr = a.series, at = (n: number) => sr[sr.length - 1].views - sr[sr.length - 1 - n].views
@@ -63,8 +63,8 @@ x(`INSERT INTO post_metrics (post_id,account_id,deliverable_id,project_id,platfo
   console.log('✓ Views-Grafik: Demo-Agentur mit Use Cases + eigenen, echte Agentur ohne')
 
   const v = await viralClipsFor(env, demo)
-  assert.deepEqual(v.map((c) => c.views), [35_400_000, 13_100_000, 11_600_000, 6_400_000, 821_000, 500_000, 475_000, 1000])
-  assert.ok(v.slice(0, 7).every((c) => c.url?.startsWith('https://www.instagram.com/reel/')))
+  assert.deepEqual(v.map((c) => c.views), [35_400_000, 11_600_000, 6_400_000, 500_000, 475_000, 1000])
+  assert.ok(v.slice(0, 5).every((c) => c.url?.startsWith('https://www.instagram.com/reel/')))
   assert.deepEqual((await viralClipsFor(env, real)).map((c) => c.id), ['d2'])
   console.log('✓ Virale Clips: genau die angegebenen Reels in der richtigen Reihenfolge, echte Agentur ohne')
 })().catch((e) => {

@@ -23,7 +23,7 @@ Das ist eine gute Nachricht: Jedes Video hat eine faire Chance, unabhängig von 
 
 Das hängt von Material, Nische und Budget ab. Ein paar Beispiele aus unseren [Case Studies](/#case-studies):
 
-- **Max Tornow, Business-Mentor:** 70 Mio. organische Views über zwei Accounts.
+- **DinDrop, Creator-Brand:** über 100 Mio. organische Views.
 - **Caspian Blue Caviar, Luxus-Delikatessen:** über 40 Mio. organische Views.
 - **Levantine Istanbul, Restaurant:** 3 Mio. Views und von 0 auf 70.000 Follower.
 

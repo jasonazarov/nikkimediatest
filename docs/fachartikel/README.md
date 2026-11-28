@@ -52,7 +52,6 @@ Reel-Zahlen; keine Laufzeiten, Umsätze oder Reservierungen. Alle Zahlen „im K
 | 16 | Clipping Nebenverdienst | Für wen ist Clipping? Ein Nebenverdienst neben dem Job | /fachartikel/clipping-nebenverdienst-neben-dem-job |
 | 17 | Clipping ohne Erfahrung | Braucht man Vorerfahrung für Clipping? | /fachartikel/clipping-ohne-vorerfahrung |
 | 18 | Use Case DinDrop | Case Study DinDrop: Wie entstehen über 100 Mio. organische Views? | /fachartikel/case-study-dindrop |
-| 19 | Use Case Max Tornow | Case Study Max Tornow: Wie wird Coaching-Content viral? | /fachartikel/case-study-max-tornow |
 | 20 | Use Case Caspian Blue Caviar | Case Study Caspian Blue: Wie verkauft man Kaviar mit Kurzvideos? | /fachartikel/case-study-caspian-blue-caviar |
 | 21 | Use Case Levantine Istanbul | Case Study Levantine Istanbul: Wie wächst ein Restaurant? | /fachartikel/case-study-levantine-istanbul |
 | 22 | Use Case Panperium | Case Study Panperium: Wie werden Produktvideos nicht weggewischt? | /fachartikel/case-study-panperium |

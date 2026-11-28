@@ -156,7 +156,6 @@ const CLIP_ACCOUNTS = {
   caspianbluecaviar: 'Caspian Blue',
   dindrop7: 'DinDrop',
   levantine_istanbul: 'Levantine',
-  max_tornow_business: 'Max Tornow',
   panperium: 'Panperium',
   // TikTok-Clipping-Accounts (Use Cases November 2026): das Etikett nennt den Kunden, nicht den Account.
   nikkiclips1: 'Omid Mouazzen',
@@ -186,7 +185,7 @@ const CLIPWALL: readonly { speed: number; reverse: boolean; clips: readonly Clip
       ['nikkiclips1', 'video', '7697936933170842902'],
       ['levantine_istanbul', 'reel', 'DEUXjpeIHPR'],
       ['caspianbluecaviar', 'reel', 'DMzr3__qHsw'],
-      ['max_tornow_business', 'reel', 'C8pRTW6MinC'],
+      ['dindrop7', 'reel', 'DRSI7B3CI1M'],
       ['kavkazkibiror', 'video', '7697192512531909891'],
       ['dindrop7', 'reel', 'DPRDIqUiIeB'],
       ['panperium', 'p', 'DZurxhPjezN'],
@@ -202,13 +201,13 @@ const CLIPWALL: readonly { speed: number; reverse: boolean; clips: readonly Clip
       ['levantine_istanbul', 'reel', 'C9406cJIC_D'],
       ['kavkazkibiror', 'video', '7698596967307431190'],
       ['dindrop7', 'reel', 'DbbJyZgIUjl'],
-      ['max_tornow_business', 'reel', 'C_PxECKAj61'],
+      ['caspianbluecaviar', 'reel', 'DaIZcxnqCPw'],
       ['nikkiclips1', 'video', '7696153649105341718'],
       ['panperium', 'reel', 'DZvEvMPNa15'],
       ['caspianbluecaviar', 'reel', 'DP_uoY6jFCU'],
       ['dindrop7', 'reel', 'DZlBQOrgilt'],
       ['kavkazkibiror', 'video', '7698966279020907798'],
-      ['max_tornow_business', 'reel', 'DCHhYijJK4b'],
+      ['dindrop7', 'reel', 'DNF5zC7o66_'],
     ],
   },
 ]
@@ -240,7 +239,7 @@ const FEED_TILES: readonly string[] = [
   'dindrop7-DM-7GyZIkb0',
   'caspianbluecaviar-DQ4ga9SDEnj',
   'panperium-DbGw3_SCDud',
-  'max_tornow_business-C1xEPryiQ4t',
+  'nikkiclips1-7696153649105341718',
   'dindrop7-DbbJyZgIUjl',
 ]
 
@@ -582,7 +581,6 @@ ${AURORA}
       <span class="chip"><i class="chip__ini chip__ini--photo"><img src="/img/avatars/caspianbluecaviar.jpg" alt="" loading="lazy" decoding="async" width="30" height="30">CB</i><b>Caspian Blue Caviar<small>Luxus-Delikatessen</small></b></span>
       <span class="chip"><i class="chip__ini chip__ini--photo"><img src="/img/avatars/dindrop7.jpg" alt="" loading="lazy" decoding="async" width="30" height="30">DD</i><b>DinDrop<small>Creator-Brand</small></b></span>
       <span class="chip"><i class="chip__ini chip__ini--photo"><img src="/img/avatars/panperium.jpg" alt="" loading="lazy" decoding="async" width="30" height="30">PP</i><b>Panperium<small>Luxury-Lifestyle</small></b></span>
-      <span class="chip"><i class="chip__ini chip__ini--photo"><img src="/img/avatars/max_tornow_business.jpg" alt="" loading="lazy" decoding="async" width="30" height="30">MT</i><b>Max Tornow<small>Business-Mentor</small></b></span>
       <span class="chip"><i class="chip__ini chip__ini--photo"><img src="/img/avatars/levantine_istanbul.jpg" alt="" loading="lazy" decoding="async" width="30" height="30">LV</i><b>Levantine Istanbul<small>Fire Cuisine Bar</small></b></span>
       <span class="chip"><i class="chip__ini chip__ini--photo"><img src="/img/avatars/omid_mouazzen.jpg" alt="" loading="lazy" decoding="async" width="30" height="30">OM</i><b>Omid Mouazzen<small>Hypercars &amp; Lifestyle</small></b></span>
       <span class="chip"><i class="chip__ini chip__ini--photo"><img src="/img/avatars/islam_dulatov.jpg" alt="" loading="lazy" decoding="async" width="30" height="30">ID</i><b>Islam Dulatov<small>UFC-Kämpfer</small></b></span>

@@ -45,7 +45,7 @@ Das Material hast du oft schon. Die Verteilung wird über Clipping eingekauft, a
 
 ## Ergebnisse, die zeigen, wie groß das werden kann
 
-Max Tornow erreichte als Business-Mentor über zwei Accounts 70 Mio. organische Views. DinDrop kam auf über 100 Mio. Views, ein einzelnes Reel auf 35,4 Mio. Mehr in den [Case Studies](/#case-studies).
+DinDrop kam auf über 100 Mio. Views, ein einzelnes Reel auf 35,4 Mio. Caspian Blue Caviar erreichte über 40 Mio. organische Views. Mehr in den [Case Studies](/#case-studies).
 
 ## So startest du deine eigene Maschine
 

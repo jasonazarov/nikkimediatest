@@ -50,7 +50,7 @@ Bei Nikki Media bekommst du auf Wunsch Content-Vorgaben, damit dein Material von
 
 ## Gute Beispiele aus der Praxis
 
-Hinter unseren [Case Studies](/#case-studies) steht immer starkes Material: Max Tornow mit klaren Business-Aussagen (70 Mio. Views über zwei Accounts), Levantine Istanbul mit dem Feuer in der Küche (3 Mio. Views, 0 auf 70.000 Follower), Caspian Blue Caviar mit Luxus, den man sehen will (über 40 Mio. Views).
+Hinter unseren [Case Studies](/#case-studies) steht immer starkes Material: Omid Mouazzen mit Hypercars und Lifestyle (1,3 Mio. Views in 8 Tagen), Levantine Istanbul mit dem Feuer in der Küche (3 Mio. Views, 0 auf 70.000 Follower), Caspian Blue Caviar mit Luxus, den man sehen will (über 40 Mio. Views).
 
 ## Wie es danach weitergeht
 

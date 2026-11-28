@@ -134,8 +134,8 @@ const CASE_IMAGES = [
   'caspianbluecaviar-DQ4ga9SDEnj', 'dindrop7-DM-7GyZIkb0', 'dindrop7-DPRDIqUiIeB', 'dindrop7-DZlBQOrgilt',
   'dindrop7-DbLpapmA_Bw', 'dindrop7-DbbJyZgIUjl', 'levantine_istanbul-C9406cJIC_D',
   'levantine_istanbul-DBQxgMHAw1U', 'levantine_istanbul-DEUXjpeIHPR', 'levantine_istanbul-DUTFpaeiMZA',
-  'levantine_istanbul-Da2pgoToIw_', 'max_tornow_business-C1xEPryiQ4t', 'max_tornow_business-C8pRTW6MinC',
-  'max_tornow_business-C_PxECKAj61', 'max_tornow_business-DCHhYijJK4b', 'panperium-DZF78B8je1g',
+  'levantine_istanbul-Da2pgoToIw_', 'dindrop7-DRSI7B3CI1M', 'dindrop7-DNF5zC7o66_',
+  'caspianbluecaviar-DaIZcxnqCPw', 'dindrop7-DY77rgqAHmj', 'panperium-DZF78B8je1g',
   'panperium-DZfCoAoNLUi', 'panperium-DZurxhPjezN', 'panperium-DZvEvMPNa15', 'panperium-DbGw3_SCDud',
 ] as const
 

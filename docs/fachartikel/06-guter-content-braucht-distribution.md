@@ -53,7 +53,7 @@ Bei Nikki Media läuft die Distribution in vier Schritten:
 3. Die Clips gehen über unser Netzwerk aus über 5.000 Clippern und Creatorn raus.
 4. Was funktioniert, wird verstärkt. Bezahlt wird nur echte Reichweite, ~5 € pro 1.000 Views.
 
-Ergebnisse aus unseren [Case Studies](/#case-studies): DinDrop über 100 Mio. Views, Max Tornow 70 Mio., Caspian Blue Caviar über 40 Mio.
+Ergebnisse aus unseren [Case Studies](/#case-studies): DinDrop über 100 Mio. Views, Caspian Blue Caviar über 40 Mio., Levantine Istanbul 3 Mio.
 
 ## Häufige Fragen
 

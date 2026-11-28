@@ -4,8 +4,8 @@ import type { ViralClip } from './viral'
 /* ==========================================================================
    Use Cases im Dashboard der Demo-Agentur (Vorgabe des Auftraggebers, November 2026)
 
-   Die Case Studies der Startseite (DinDrop, Max Tornow, Caspian Blue,
-   Levantine Istanbul, Panperium) erscheinen bei theguardians als Kampagnen:
+   Die Case Studies der Startseite (DinDrop, Caspian Blue, Levantine Istanbul,
+   Panperium) erscheinen bei theguardians als Kampagnen:
    in „Neueste Kampagnen“ und „Kampagnen“, in der Views-Grafik, bei
    „Kampagnen nach Views“, „Plattformen“ und „Virale Clips“ und auf einer
    eigenen Kampagnenseite mit den Reels.
@@ -46,13 +46,6 @@ const USE_CASES: UseCase[] = [
     ],
   },
   {
-    slug: 'max-tornow', name: 'Max Tornow', handle: 'max_tornow_business', views: 70_000_000,
-    reels: [
-      ['C1xEPryiQ4t', 13_100_000, 'max_tornow_business'], ['C0hXUyfixJt', 821_000, null],
-      ['C8pRTW6MinC', null, 'max_tornow_business'], ['C_PxECKAj61', null, 'max_tornow_business'], ['DCHhYijJK4b', null, 'max_tornow_business'],
-    ],
-  },
-  {
     slug: 'caspian-blue', name: 'Caspian Blue', handle: 'caspianbluecaviar', views: 40_000_000,
     reels: [
       ['DKZ-ra1qDiR', 6_400_000, 'caspianbluecaviar'], ['DaIZcxnqCPw', 475_000, 'caspianbluecaviar'],
@@ -78,7 +71,6 @@ const USE_CASES: UseCase[] = [
 /** Vorschaubilder, die unter /img/cases liegen (<account>-<shortcode>.jpg). */
 const IMAGES = new Set([
   'dindrop7-DRSI7B3CI1M', 'dindrop7-DNF5zC7o66_', 'dindrop7-DY77rgqAHmj', 'dindrop7-DM-7GyZIkb0', 'dindrop7-DPRDIqUiIeB', 'dindrop7-DZlBQOrgilt', 'dindrop7-DbLpapmA_Bw', 'dindrop7-DbbJyZgIUjl',
-  'max_tornow_business-C1xEPryiQ4t', 'max_tornow_business-C0hXUyfixJt', 'max_tornow_business-C8pRTW6MinC', 'max_tornow_business-C_PxECKAj61', 'max_tornow_business-DCHhYijJK4b',
   'caspianbluecaviar-DKZ-ra1qDiR', 'caspianbluecaviar-DaIZcxnqCPw', 'caspianbluecaviar-DMzr3__qHsw', 'caspianbluecaviar-DP_uoY6jFCU', 'caspianbluecaviar-DQ4ga9SDEnj',
   'levantine_istanbul-C9406cJIC_D', 'levantine_istanbul-DBQxgMHAw1U', 'levantine_istanbul-DEUXjpeIHPR', 'levantine_istanbul-DUTFpaeiMZA',
   'levantine_istanbul-Da2pgoToIw_', 'panperium-DZF78B8je1g', 'panperium-DZfCoAoNLUi', 'panperium-DZurxhPjezN', 'panperium-DZvEvMPNa15',

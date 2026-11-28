@@ -55,7 +55,7 @@ Der Hebel liegt darin, dass sich diese Stufen gegenseitig verstärken. Je bekann
 
 ## Ein Beispiel aus der Praxis
 
-Max Tornow, Business-Mentor, gehört zu unseren [Case Studies](/#case-studies). Über Clipping kamen 70 Mio. organische Views über zwei Accounts zusammen. Für eine Personal Brand bedeutet das: Seine Zielgruppe hat ihn in kurzer Zeit immer wieder gesehen, auf vielen Accounts und in vielen Varianten. Genau das ist Omnipräsenz.
+Omid Mouazzen, YouTube-Creator für Hypercars und Lifestyle, gehört zu unseren [Case Studies](/#case-studies). Über Clipping kamen auf TikTok in nur 8 Tagen 1,3 Mio. Views zusammen. Für eine Personal Brand bedeutet das: Seine Zielgruppe hat ihn in kurzer Zeit immer wieder gesehen, in vielen Clips und vielen Varianten. Genau das ist Omnipräsenz.
 
 > Omnipräsenz ist kein Zufall und keine Frage des Talents. Sie ist das Ergebnis von gutem Content, Menge, Regelmäßigkeit und Verteilung.
 

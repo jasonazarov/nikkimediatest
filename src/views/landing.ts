@@ -262,7 +262,7 @@ ${AURORA}
               <div class="tile tile--real" style="background:linear-gradient(160deg,#51f8a7,#1a764a)"><img src="/img/cases/caspianbluecaviar-DQ4ga9SDEnj.jpg" alt="" loading="lazy" decoding="async" width="270" height="480"><span>DEINE MARKE</span></div>
               <div class="tile tile--real" style="background:linear-gradient(160deg,#26c277,#1c3428)"><img src="/img/cases/levantine_istanbul-Da2pgoToIw_.jpg" alt="" loading="lazy" decoding="async" width="270" height="480"><span>DEINE MARKE</span></div>
               <div class="tile tile--real" style="background:linear-gradient(160deg,#62f8b0,#1f8a56)"><img src="/img/cases/panperium-DZurxhPjezN.jpg" alt="" loading="lazy" decoding="async" width="270" height="480"><span>DEINE MARKE</span></div>
-              <div class="tile tile--real" style="background:linear-gradient(160deg,#31d988,#234334)"><img src="/img/cases/max_tornow_business-C1xEPryiQ4t.jpg" alt="" loading="lazy" decoding="async" width="270" height="480"><span>DEINE MARKE</span></div>
+              <div class="tile tile--real" style="background:linear-gradient(160deg,#31d988,#234334)"><img src="/img/cases/nikkiclips1-7696153649105341718.jpg" alt="" loading="lazy" decoding="async" width="270" height="480"><span>DEINE MARKE</span></div>
             </div>
           </div>
         </div>
@@ -285,7 +285,6 @@ ${AURORA}
       <span class="chip"><i class="chip__ini chip__ini--photo"><img src="/img/avatars/caspianbluecaviar.jpg" alt="" loading="lazy" decoding="async" width="30" height="30">CB</i><b>Caspian Blue Caviar<small>Luxus-Delikatessen</small></b></span>
       <span class="chip"><i class="chip__ini chip__ini--photo"><img src="/img/avatars/dindrop7.jpg" alt="" loading="lazy" decoding="async" width="30" height="30">DD</i><b>DinDrop<small>Creator-Brand</small></b></span>
       <span class="chip"><i class="chip__ini chip__ini--photo"><img src="/img/avatars/panperium.jpg" alt="" loading="lazy" decoding="async" width="30" height="30">PP</i><b>Panperium<small>Luxury-Lifestyle</small></b></span>
-      <span class="chip"><i class="chip__ini chip__ini--photo"><img src="/img/avatars/max_tornow_business.jpg" alt="" loading="lazy" decoding="async" width="30" height="30">MT</i><b>Max Tornow<small>Business-Mentor</small></b></span>
       <span class="chip"><i class="chip__ini chip__ini--photo"><img src="/img/avatars/levantine_istanbul.jpg" alt="" loading="lazy" decoding="async" width="30" height="30">LV</i><b>Levantine Istanbul<small>Fire Cuisine Bar</small></b></span>
       <span class="chip"><i class="chip__ini chip__ini--photo"><img src="/img/avatars/omid_mouazzen.jpg" alt="" loading="lazy" decoding="async" width="30" height="30">OM</i><b>Omid Mouazzen<small>Hypercars &amp; Lifestyle</small></b></span>
       <span class="chip"><i class="chip__ini chip__ini--photo"><img src="/img/avatars/islam_dulatov.jpg" alt="" loading="lazy" decoding="async" width="30" height="30">ID</i><b>Islam Dulatov<small>UFC-Kämpfer</small></b></span>
@@ -313,9 +312,9 @@ ${AURORA}
           <img src="/img/cases/caspianbluecaviar-DQ4ga9SDEnj.jpg" alt="Clip von @caspianbluecaviar" loading="lazy" decoding="async" width="270" height="480">
           <span class="clipwall__tag"><img class="clipwall__av" src="/img/avatars/caspianbluecaviar.jpg" alt="" loading="lazy" decoding="async" width="18" height="18"><span>Caspian Blue</span></span>
         </a>
-        <a class="clipwall__card" href="https://www.instagram.com/max_tornow_business/reel/C1xEPryiQ4t/" target="_blank" rel="noopener">
-          <img src="/img/cases/max_tornow_business-C1xEPryiQ4t.jpg" alt="Clip von @max_tornow_business" loading="lazy" decoding="async" width="270" height="480">
-          <span class="clipwall__tag"><img class="clipwall__av" src="/img/avatars/max_tornow_business.jpg" alt="" loading="lazy" decoding="async" width="18" height="18"><span>Max Tornow</span></span>
+        <a class="clipwall__card" href="https://www.instagram.com/dindrop7/reel/DRSI7B3CI1M/" target="_blank" rel="noopener">
+          <img src="/img/cases/dindrop7-DRSI7B3CI1M.jpg" alt="Clip von @dindrop7" loading="lazy" decoding="async" width="270" height="480">
+          <span class="clipwall__tag"><img class="clipwall__av" src="/img/avatars/dindrop7.jpg" alt="" loading="lazy" decoding="async" width="18" height="18"><span>DinDrop</span></span>
         </a>
         <a class="clipwall__card" href="https://www.instagram.com/panperium/p/DZurxhPjezN/" target="_blank" rel="noopener">
           <img src="/img/cases/panperium-DZurxhPjezN.jpg" alt="Beitrag von @panperium" loading="lazy" decoding="async" width="270" height="480">
@@ -381,9 +380,9 @@ ${AURORA}
           <img src="/img/cases/nikkiclips1-7696153649105341718.jpg" alt="Clip von @nikkiclips1" loading="lazy" decoding="async" width="270" height="480">
           <span class="clipwall__tag"><img class="clipwall__av" src="/img/avatars/omid_mouazzen.jpg" alt="" loading="lazy" decoding="async" width="18" height="18"><span>Omid Mouazzen</span></span>
         </a>
-        <a class="clipwall__card" href="https://www.instagram.com/max_tornow_business/reel/C8pRTW6MinC/" target="_blank" rel="noopener">
-          <img src="/img/cases/max_tornow_business-C8pRTW6MinC.jpg" alt="Clip von @max_tornow_business" loading="lazy" decoding="async" width="270" height="480">
-          <span class="clipwall__tag"><img class="clipwall__av" src="/img/avatars/max_tornow_business.jpg" alt="" loading="lazy" decoding="async" width="18" height="18"><span>Max Tornow</span></span>
+        <a class="clipwall__card" href="https://www.instagram.com/caspianbluecaviar/reel/DaIZcxnqCPw/" target="_blank" rel="noopener">
+          <img src="/img/cases/caspianbluecaviar-DaIZcxnqCPw.jpg" alt="Clip von @caspianbluecaviar" loading="lazy" decoding="async" width="270" height="480">
+          <span class="clipwall__tag"><img class="clipwall__av" src="/img/avatars/caspianbluecaviar.jpg" alt="" loading="lazy" decoding="async" width="18" height="18"><span>Caspian Blue</span></span>
         </a>
         <a class="clipwall__card" href="https://www.instagram.com/panperium/reel/DZvEvMPNa15/" target="_blank" rel="noopener">
           <img src="/img/cases/panperium-DZvEvMPNa15.jpg" alt="Clip von @panperium" loading="lazy" decoding="async" width="270" height="480">
@@ -401,17 +400,17 @@ ${AURORA}
           <img src="/img/cases/dindrop7-DZlBQOrgilt.jpg" alt="Clip von @dindrop7" loading="lazy" decoding="async" width="270" height="480">
           <span class="clipwall__tag"><img class="clipwall__av" src="/img/avatars/dindrop7.jpg" alt="" loading="lazy" decoding="async" width="18" height="18"><span>DinDrop</span></span>
         </a>
-        <a class="clipwall__card" href="https://www.instagram.com/max_tornow_business/reel/C_PxECKAj61/" target="_blank" rel="noopener">
-          <img src="/img/cases/max_tornow_business-C_PxECKAj61.jpg" alt="Clip von @max_tornow_business" loading="lazy" decoding="async" width="270" height="480">
-          <span class="clipwall__tag"><img class="clipwall__av" src="/img/avatars/max_tornow_business.jpg" alt="" loading="lazy" decoding="async" width="18" height="18"><span>Max Tornow</span></span>
+        <a class="clipwall__card" href="https://www.instagram.com/caspianbluecaviar/reel/DP_uoY6jFCU/" target="_blank" rel="noopener">
+          <img src="/img/cases/caspianbluecaviar-DP_uoY6jFCU.jpg" alt="Clip von @caspianbluecaviar" loading="lazy" decoding="async" width="270" height="480">
+          <span class="clipwall__tag"><img class="clipwall__av" src="/img/avatars/caspianbluecaviar.jpg" alt="" loading="lazy" decoding="async" width="18" height="18"><span>Caspian Blue</span></span>
         </a>
         <a class="clipwall__card" href="https://www.instagram.com/panperium/p/DbGw3_SCDud/" target="_blank" rel="noopener">
           <img src="/img/cases/panperium-DbGw3_SCDud.jpg" alt="Beitrag von @panperium" loading="lazy" decoding="async" width="270" height="480">
           <span class="clipwall__tag"><img class="clipwall__av" src="/img/avatars/panperium.jpg" alt="" loading="lazy" decoding="async" width="18" height="18"><span>Panperium</span></span>
         </a>
-        <a class="clipwall__card" href="https://www.instagram.com/max_tornow_business/reel/DCHhYijJK4b/" target="_blank" rel="noopener">
-          <img src="/img/cases/max_tornow_business-DCHhYijJK4b.jpg" alt="Clip von @max_tornow_business" loading="lazy" decoding="async" width="270" height="480">
-          <span class="clipwall__tag"><img class="clipwall__av" src="/img/avatars/max_tornow_business.jpg" alt="" loading="lazy" decoding="async" width="18" height="18"><span>Max Tornow</span></span>
+        <a class="clipwall__card" href="https://www.instagram.com/dindrop7/reel/DNF5zC7o66_/" target="_blank" rel="noopener">
+          <img src="/img/cases/dindrop7-DNF5zC7o66_.jpg" alt="Clip von @dindrop7" loading="lazy" decoding="async" width="270" height="480">
+          <span class="clipwall__tag"><img class="clipwall__av" src="/img/avatars/dindrop7.jpg" alt="" loading="lazy" decoding="async" width="18" height="18"><span>DinDrop</span></span>
         </a>
       </div>
     </div>
@@ -948,85 +947,12 @@ ${AURORA}
         </div>
       </article>
 
-      <!-- ─── Case 3 · Max Tornow ──────────────────────────────────────── -->
-      <article class="case rv">
-        <div class="case__inner">
-          <div class="case__copy">
-            <span class="case__tag">Business-Mentor &amp; Info-Business</span>
-            <h3>Max Tornow: Talking-Head-Content, tausendfach ausgespielt</h3>
-            <p>
-              Coaching-Content lebt von Aussagen, nicht von Bildern. Aus langen Interviews,
-              Calls und Trainings haben wir die stärksten Passagen herausgeschnitten,
-              untertitelt und als Reels ausgerollt. Genau die Clips, die eine Zielgruppe
-              anziehen, die wirklich kaufbereit ist, statt reiner Reichweite.
-            </p>
-            <ul class="case__bullets">
-              <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M2 6.4 4.6 9 10 3.2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span> Long-Form-Material zu Statement-Clips verdichtet</li>
-              <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M2 6.4 4.6 9 10 3.2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span> Automatische Untertitel &amp; Retention-Schnitt</li>
-              <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none"><path d="M2 6.4 4.6 9 10 3.2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span> Accounts vorgewärmt auf Business- &amp; Online-Business-Nische</li>
-            </ul>
-            <div class="case__stats">
-              <div class="case__stat"><b data-count="70" data-suffix=" Mio.">0</b><small>organische Views (2 Accounts)</small></div>
-            </div>
-            <div class="case__links" style="margin-top:20px;display:flex;flex-wrap:wrap;gap:10px 24px">
-              <a class="case__link" style="margin-top:0" href="https://www.instagram.com/max_tornow_business/" target="_blank" rel="noopener">
-                @max_tornow_business auf Instagram ansehen
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              </a>
-              <a class="case__link" style="margin-top:0" href="https://www.instagram.com/max_tornow/" target="_blank" rel="noopener">
-                @max_tornow auf Instagram ansehen
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              </a>
-            </div>
-          </div>
-
-          <div class="case__widget">
-            <div class="igw">
-              <div class="igw__head">
-                <span class="igw__av"><span><img src="/img/avatars/max_tornow_business.jpg" alt="Profilbild von @max_tornow_business" loading="lazy" decoding="async" width="52" height="52">MT</span></span>
-                <span class="igw__id"><b>max_tornow_business</b><small>Max Tornow · Business-Mentor</small></span>
-                <span class="igw__ig" aria-hidden="true">
-                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2.5" y="2.5" width="19" height="19" rx="5.4"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1.2" fill="currentColor" stroke="none"/></svg>
-                </span>
-              </div>
-
-              <div class="igw__meta">
-                <div><b>31,4 Mio.</b><small>Views</small></div>
-              </div>
-
-              <div class="igw__grid">
-                <div class="igw__cell">
-                  <a class="igw__poster igw__poster--photo" href="https://www.instagram.com/max_tornow_business/reel/DCHhYijJK4b/" target="_blank" rel="noopener" aria-label="Reel von @max_tornow_business auf Instagram ansehen">
-                    <img src="/img/cases/max_tornow_business-DCHhYijJK4b.jpg" alt="Vorschaubild eines Reels von @max_tornow_business" loading="lazy" decoding="async" width="360" height="640">
-                  </a>
-                </div>
-                <div class="igw__cell">
-                  <a class="igw__poster igw__poster--photo" href="https://www.instagram.com/max_tornow_business/reel/C8pRTW6MinC/" target="_blank" rel="noopener" aria-label="Reel von @max_tornow_business auf Instagram ansehen">
-                    <img src="/img/cases/max_tornow_business-C8pRTW6MinC.jpg" alt="Vorschaubild eines Reels von @max_tornow_business" loading="lazy" decoding="async" width="360" height="640">
-                  </a>
-                </div>
-                <div class="igw__cell">
-                  <a class="igw__poster igw__poster--photo" href="https://www.instagram.com/max_tornow_business/reel/C_PxECKAj61/" target="_blank" rel="noopener" aria-label="Reel von @max_tornow_business auf Instagram ansehen">
-                    <img src="/img/cases/max_tornow_business-C_PxECKAj61.jpg" alt="Vorschaubild eines Reels von @max_tornow_business" loading="lazy" decoding="async" width="360" height="640">
-                  </a>
-                </div>
-              </div>
-
-              <div class="igw__foot">
-                <small>Kampagne läuft · täglich neue Clips</small>
-                <a href="https://www.instagram.com/max_tornow_business/" target="_blank" rel="noopener">Profil öffnen</a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </article>
-
-      <!-- ─── Case 4 · Omid Mouazzen (TikTok, Clipping-Account @nikkiclips1) ── -->
+      <!-- ─── Case 3 · Omid Mouazzen (TikTok, Clipping-Account @nikkiclips1) ── -->
       <!-- Zahlen laut Auftraggeber (November 2026): 1,3 Mio. Views nach 8 Tagen. Profilbild: YouTube-Kanal.
            Die drei Kacheln führen auf die drei vom Auftraggeber ausgewählten Videos. Den eingebetteten
            TikTok-Player haben wir verworfen (TikTok blendet oft „Schau dir dieses Video bei TikTok an“ ein);
            Standbilder = TikTok-Vorschaubilder der Videos, /img/cases/nikkiclips1-<id>.jpg. -->
-      <article class="case case--rev rv">
+      <article class="case rv">
         <div class="case__inner">
           <div class="case__copy">
             <span class="case__tag">Hypercars &amp; Lifestyle · YouTube-Creator</span>
@@ -1091,10 +1017,10 @@ ${AURORA}
         </div>
       </article>
 
-      <!-- ─── Case 5 · Islam Dulatov (TikTok, Clipping-Account @kavkazkibiror) ── -->
+      <!-- ─── Case 4 · Islam Dulatov (TikTok, Clipping-Account @kavkazkibiror) ── -->
       <!-- Zahlen laut Auftraggeber (November 2026): 1 Mio. Views. Profilbild: offizielles Porträt (vom Auftraggeber geschickt).
            Kacheln: Vorschaubilder der drei vom Auftraggeber ausgewählten TikTok-Videos, /img/cases/kavkazkibiror-<id>.jpg. -->
-      <article class="case rv">
+      <article class="case case--rev rv">
         <div class="case__inner">
           <div class="case__copy">
             <span class="case__tag">UFC-Kämpfer · Sport &amp; MMA</span>
@@ -1159,8 +1085,8 @@ ${AURORA}
         </div>
       </article>
 
-      <!-- ─── Case 6 · Levantine Istanbul ──────────────────────────────── -->
-      <article class="case case--rev rv">
+      <!-- ─── Case 5 · Levantine Istanbul ──────────────────────────────── -->
+      <article class="case rv">
         <div class="case__inner">
           <div class="case__copy">
             <span class="case__tag">Gastronomie &amp; Restaurant</span>
@@ -1227,10 +1153,10 @@ ${AURORA}
         </div>
       </article>
 
-      <!-- ─── Case 7 · Panperium ───────────────────────────────────────── -->
+      <!-- ─── Case 6 · Panperium ───────────────────────────────────────── -->
       <!-- Branchen-Bezeichnung an den tatsächlichen Account angeglichen:
            @panperium ist eine Luxury-Lifestyle-/Trading-Marke, keine Food-Marke. -->
-      <article class="case rv">
+      <article class="case case--rev rv">
         <div class="case__inner">
           <div class="case__copy">
             <span class="case__tag">Luxury-Lifestyle &amp; Trading</span>
@@ -1321,10 +1247,6 @@ ${AURORA}
 
         <div class="igembed" data-embed="https://www.instagram.com/reel/DEUXjpeIHPR/embed/" data-handle="@levantine_istanbul" data-link="https://www.instagram.com/levantine_istanbul/reel/DEUXjpeIHPR/" data-embed-title="Instagram-Reel von levantine_istanbul">
           <div class="igembed__ph"><img class="igembed__av" src="/img/avatars/levantine_istanbul.jpg" alt="" loading="lazy" decoding="async" width="46" height="46"><b>@levantine_istanbul</b><span>Beitrag wird von Instagram geladen …</span></div>
-        </div>
-
-        <div class="igembed" data-embed="https://www.instagram.com/reel/DCHhYijJK4b/embed/" data-handle="@max_tornow_business" data-link="https://www.instagram.com/max_tornow_business/reel/DCHhYijJK4b/" data-embed-title="Instagram-Reel von max_tornow_business">
-          <div class="igembed__ph"><img class="igembed__av" src="/img/avatars/max_tornow_business.jpg" alt="" loading="lazy" decoding="async" width="46" height="46"><b>@max_tornow_business</b><span>Beitrag wird von Instagram geladen …</span></div>
         </div>
 
         <div class="igembed" data-embed="https://www.instagram.com/reel/DM-7GyZIkb0/embed/" data-handle="@dindrop7" data-link="https://www.instagram.com/dindrop7/reel/DM-7GyZIkb0/" data-embed-title="Instagram-Reel von dindrop7">

@@ -545,7 +545,7 @@ Routen, APIs, Formularfeldern oder Abläufen; `python3 tools/guard.py` beweist d
   dunkler, es wird nicht angestrahlt. **Buttons sind nicht animiert:** kein Wippen, Puls oder Glanz
   (früher `ctaBob`/`ctaPulse`/`ctaSheen`/`badgeLift` in `site.css`). Die Dashboards haben das Licht nicht.
 - **Use Cases im Dashboard der Demo-Agentur** (Vorgabe des Auftraggebers, November 2026; `src/lib/showcase.ts`):
-  DinDrop, Max Tornow, Caspian Blue, Levantine Istanbul und Panperium erscheinen bei theguardians
+  DinDrop, Caspian Blue, Levantine Istanbul und Panperium erscheinen bei theguardians
   (`users.demo = 1`, Rolle `agency`) als Kampagnen: „Neueste Kampagnen“, „Kampagnen“, Views-Grafik,
   „Kampagnen nach Views“, „Plattformen“, „Virale Clips“ und `/collaboration/kampagne/usecase-<slug>`.
   Die Videos liefen NICHT über die Plattform, deshalb stehen die Zahlen wie das übrige Demo-Netzwerk im
@@ -649,7 +649,8 @@ Routen, APIs, Formularfeldern oder Abläufen; `python3 tools/guard.py` beweist d
   Livegang erneut fragen, nichts kaputt machen). Jeder Artikel aus `docs/fachartikel` wird mit der Live-Fassung
   verglichen: neu → veröffentlicht; live steht eine ÄLTERE Fassung aus der Git-Historie der Datei → Text ersetzt,
   Sichtbarkeit bleibt; live identisch → nichts; live ein Text, den es in der Historie nie gab (im Admin bearbeitet)
-  → bleibt unangetastet, ebenso im Admin Ausgeblendetes. Gefragt (j/n) wird NUR, wenn es Neues gibt.
+  → bleibt unangetastet, ebenso im Admin Ausgeblendetes. Adressen in `ZURUECKGEZOGEN` werden live gelöscht.
+  Gefragt (j/n) wird NUR, wenn es Neues gibt.
   Hand-Lauf ohne Rücksicht auf Admin-Änderungen: `--veroeffentlichen --ersetzen`. Ohne Zusätze nur als
   unveröffentlichte Entwürfe und ohne Vorhandenes anzufassen.
 - **Agentur-Übersicht: Kampagnen ganz oben** (Vorgabe des Auftraggebers, per Vorschau freigegeben, November 2026):
@@ -699,9 +700,14 @@ Routen, APIs, Formularfeldern oder Abläufen; `python3 tools/guard.py` beweist d
   vom Auftraggeber ausgewählten Videos (Vorschaubilder aus den öffentlichen TikTok-Videoseiten, `/img/cases/<account>-<id>.jpg`,
   Klick öffnet das Video), in der Kundenleiste und in der Clip-Wand von Startseite, `/clipper` und `/creator`
   (`CLIP_ACCOUNTS`, `CLIP_AVATAR`, Art `video` = TikTok). Profilbilder: Omids YouTube-Bild, Islams offizielles Porträt.
-  Reihenfolge der Case Studies (Vorgabe): DinDrop, Caspian Blue, Max Tornow, Omid Mouazzen, Islam Dulatov,
+  Reihenfolge der Case Studies (Vorgabe): DinDrop, Caspian Blue, Omid Mouazzen, Islam Dulatov,
   Levantine Istanbul, Panperium. Der eingebettete TikTok-Player wurde verworfen: TikTok zeigt dort oft nur
   „Schau dir dieses Video bei TikTok an“.
+- **Max Tornow ist KEIN Use Case mehr** (Vorgabe des Auftraggebers, November 2026: „überall, wo er abgebildet ist,
+  entfernen“): raus aus Case Studies, Kundenleiste, Clip-Wänden und Feed-Kacheln von `/`, `/clipper` und `/creator`,
+  aus den Use Cases der Demo-Agentur (`USE_CASES`, Gesamtviews dort jetzt 143,45 Mio.), dem Demo-Netzwerk und den
+  Fachartikeln; Bilder unter `/img/cases` und `/img/avatars` gelöscht. Seine Case Study `case-study-max-tornow` löscht
+  der Fachartikel-Abgleich live (`ZURUECKGEZOGEN` in `scripts/fachartikel-import.mjs`). Nicht wieder einbauen.
 - **Extern gepostete Videos zählen mit** (Vorgabe des Auftraggebers, November 2026; Migration 0029
   `external_posts`, `syncExternalPosts` in `src/lib/metrics.ts`): Clipper posten oft selbst in der App der
   Plattform. Für jeden Account, der an einer KAMPAGNE hängt (`publish_accounts.project_id`, nicht Creator-Accounts),

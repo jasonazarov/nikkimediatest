@@ -42,7 +42,7 @@ Masse ohne Kontrolle schadet einer Marke. Deshalb braucht eine Clipping-Armee kl
 
 ## Was eine Clipping-Armee bisher erreicht hat
 
-Aus unseren [Case Studies](/#case-studies): DinDrop über 100 Mio. organische Views, Max Tornow 70 Mio., Caspian Blue Caviar über 40 Mio. Dahinter steht jedes Mal kein einzelnes Wundervideo, sondern ein Netzwerk aus vielen Clippern, das über Wochen konsequent postet.
+Aus unseren [Case Studies](/#case-studies): DinDrop über 100 Mio. organische Views, Caspian Blue Caviar über 40 Mio., Levantine Istanbul 3 Mio. Dahinter steht jedes Mal kein einzelnes Wundervideo, sondern ein Netzwerk aus vielen Clippern, das über Wochen konsequent postet.
 
 ## Kann man eine Clipping-Armee selbst aufbauen?
 

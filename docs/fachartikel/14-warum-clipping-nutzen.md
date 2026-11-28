@@ -40,7 +40,6 @@ Clipping verstärkt, was in deinem Material steckt. Deshalb ist guter Content di
 ## Ergebnisse, die zeigen, was möglich ist
 
 - **DinDrop:** über 100 Mio. organische Views, ein einzelnes Reel mit 35,4 Mio.
-- **Max Tornow:** 70 Mio. organische Views über zwei Accounts.
 - **Caspian Blue Caviar:** über 40 Mio. organische Views für Luxus-Delikatessen.
 - **Levantine Istanbul:** von 0 auf 70.000 Follower, insgesamt 3 Mio. Views.
 

@@ -14,7 +14,9 @@
  *   aktuell       live steht genau diese Fassung      → nichts zu tun
  *   im Admin bearbeitet   live steht ein Text, den es in der Historie nie gab
  *                                                      → bleibt UNANGETASTET
- * Nur wenn es neue oder neue Fassungen gibt, fragt das Skript (j/n). Sonst meldet es
+ *   zurückgezogen  Adresse steht in ZURUECKGEZOGEN (unten) und ist live noch da
+ *                                                      → wird live GELÖSCHT
+ * Nur wenn es neue, neue Fassungen oder zurückgezogene gibt, fragt das Skript (j/n). Sonst meldet es
  * „alles aktuell“ und schreibt nichts. Was im Admin ausgeblendet wurde, bleibt ausgeblendet;
  * im Admin selbst angelegte Artikel (andere Adressen) werden nie angefasst. Zwischen Abfrage
  * und Schreiben schützt `updated_at`: Wer genau dann im Admin speichert, wird nicht überschrieben.
@@ -115,6 +117,13 @@ function run(statements) {
   })
 }
 
+/**
+ * Zurückgezogene Fachartikel: Der Abgleich löscht sie live (nur genau diese Adressen).
+ * Die Datei in docs/fachartikel ist dann schon entfernt; über die Git-Historie bleibt sie erhalten.
+ *   case-study-max-tornow   Vorgabe des Auftraggebers, November 2026: Max Tornow ist kein Use Case mehr.
+ */
+const ZURUECKGEZOGEN = ['case-study-max-tornow']
+
 const COLS = 'INTO articles (id, slug, title, excerpt, body, source_url, author, published, published_at, created_at, updated_at)'
 
 const files = readdirSync(dir).filter((f) => /^\d+-.*\.md$/.test(f)).sort()
@@ -144,17 +153,19 @@ if (sync) {
     else if (history(a.file).some((old) => same(old, row))) updated.push({ ...a, row })
     else edited.push(a)
   }
+  const gone = ZURUECKGEZOGEN.filter((slug) => live.has(slug)).map((slug) => ({ slug, title: live.get(slug).title }))
   const list = (xs) => xs.map((a) => `   · ${a.title}`).join('\n')
   if (edited.length) console.log(`Im Admin bearbeitet, bleiben so wie sie sind (${edited.length}):\n${list(edited)}`)
   if (hidden.length) console.log(`Im Admin ausgeblendet, bleiben ausgeblendet (${hidden.length}):\n${list(hidden)}`)
-  if (!fresh.length && !updated.length) {
+  if (!fresh.length && !updated.length && !gone.length) {
     console.log(`Fachartikel: alle ${current.length + hidden.length + edited.length} sind auf dem neuesten Stand. Nichts zu tun.`)
     process.exit(0)
   }
   if (fresh.length) console.log(`Neu, werden veröffentlicht (${fresh.length}):\n${list(fresh)}`)
   if (updated.length) console.log(`Neue Fassung, Text wird ersetzt (${updated.length}):\n${list(updated)}`)
+  if (gone.length) console.log(`Zurückgezogen, werden gelöscht (${gone.length}):\n${list(gone)}`)
   if (current.length) console.log(`Schon aktuell, bleiben unberührt: ${current.length}`)
-  if (!(await confirm(`Diese ${fresh.length + updated.length} Fachartikel jetzt live einspielen? (j/n) `))) {
+  if (!(await confirm(`Diese ${fresh.length + updated.length + gone.length} Änderungen an Fachartikeln jetzt ${local ? 'lokal' : 'live'} einspielen? (j/n) `))) {
     console.log('Fachartikel nicht angefasst.')
     process.exit(0)
   }
@@ -168,6 +179,7 @@ if (sync) {
       (a) =>
         `UPDATE articles SET title = ${q(a.title)}, excerpt = ${q(a.excerpt)}, body = ${q(a.body)}, author = ${q(a.author)}, updated_at = ${now}\nWHERE slug = ${q(a.slug)} AND updated_at = ${Number(a.row.updated_at)};`,
     ),
+    ...gone.map((a) => `DELETE FROM articles WHERE slug = ${q(a.slug)};`),
   ])
   console.log('\nFertig. Die Artikel stehen unter /fachartikel und im Admin unter „Fachartikel“.')
   process.exit(0)

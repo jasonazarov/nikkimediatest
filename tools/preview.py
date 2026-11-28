@@ -92,12 +92,12 @@ def token_hash(token: str) -> str:
 
 PLATFORMS = ["tiktok", "instagram", "youtube"]
 CLIPPERS = ["Lena Hofer", "Jonas Berger", "Mia Wagner", "Luca Steiner", "Emma Gruber", "Noah Huber", "Sophie Bauer", "Elias Pichler"]
-CREATORS = [("Max Tornow", "Business"), ("Dina Drop", "Lifestyle"), ("Kaan Yilmaz", "Fitness")]
+CREATORS = [("Paul Kessler", "Business"), ("Dina Drop", "Lifestyle"), ("Kaan Yilmaz", "Fitness")]
 CAMPAIGNS = [
     ("Panperium Bakery Launch", 2_000_000, 1_000_000, "Food"),
     ("Caspian Caviar Herbst", 1_000_000, 500_000, "Luxus"),
     ("Levantine Istanbul Reels", 5_000_000, 2_500_000, "Gastronomie"),
-    ("Tornow Business Podcast", 1_000_000, 500_000, "Business"),
+    ("Kessler Business Podcast", 1_000_000, 500_000, "Business"),
 ]
 
 # Wer sich anmeldet. Rolle -> (user_id, Name, E-Mail)
