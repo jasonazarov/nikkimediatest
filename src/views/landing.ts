@@ -471,16 +471,15 @@ ${AURORA}
             <span class="vs__bar"><i data-bar="10" data-bar-axis="x"></i></span>
             <span class="vs__val">Individuell*</span>
           </div>
-          <div class="vs__row vs__row--win">
+          <a class="vs__row vs__row--win vs__row--ask" href="#stepper">
             <b>Nikki Media</b>
-            <span class="vs__bar"><i data-bar="100" data-bar-axis="x"></i></span>
-            <span class="vs__val">≈ 200.000</span>
-          </div>
+            <span class="vs__ask">Festpreis nach deinem Briefing <span aria-hidden="true">→</span></span>
+          </a>
         </div>
         <p class="muted" style="font-size:.76rem;margin-top:14px">
           Rechenbeispiel mit den Werten der Preisgrafik weiter unten: Meta 30 bis 50 € pro 1.000 Aufrufe ab 15 Sekunden,
-          TikTok 15 bis 30 € pro 1.000 Videoaufrufe, Nikki Media ca. 5 € pro 1.000 organische Views.
-          Werbepreise entstehen in Auktionen und schwanken. Deinen genauen Preis legen wir vor Kampagnenstart gemeinsam fest.
+          TikTok 15 bis 30 € pro 1.000 Videoaufrufe. Werbepreise entstehen in Auktionen und schwanken.
+          Bei Nikki Media bekommst du nach deinem Briefing einen festen Preis pro 1.000 organische Views, schriftlich vor dem Start.
           *Influencer: individuell vereinbart, dieser Balken ist schematisch.
         </p>
       </div>
@@ -512,8 +511,8 @@ ${AURORA}
             <h3>Herkömmliche Werbung ist teuer und ineffizient.</h3>
             <p>
               Du zahlst einen festen Preis pro 1.000 organische Views. Unser Ziel: günstigere Reichweite
-              mit besseren Resultaten als marktübliche Ads. Deinen Preis legen wir vor der Kampagne fest. Du weißt
-              vorher genau, was du bekommst. Nur Content, der performt, kostet dich etwas.
+              mit besseren Resultaten als marktübliche Ads. Deinen Preis legen wir nach deinem Briefing fest, schriftlich
+              vor dem Start. Du weißt vorher genau, was du bekommst. Nur Content, der performt, kostet dich etwas.
             </p>
           </div>
           <div class="fcard__viz">
@@ -524,14 +523,14 @@ ${AURORA}
                 <div class="cpm__bars" data-bars>
                   <div class="cpm__bar"><span>30–50 €</span><i data-bar="83.33" style="--range:40%"></i></div>
                   <div class="cpm__bar"><span>15–30 €</span><i data-bar="50" style="--range:50%"></i></div>
-                  <div class="cpm__bar cpm__bar--win"><span>ca. 5 €</span><i data-bar="8.33"></i></div>
+                  <div class="cpm__bar cpm__bar--win cpm__bar--ask"><span>Festpreis</span><em>nach<br>Briefing</em></div>
                 </div>
               </div>
               <div class="cpm__labels">
-                <div>Meta Ads<small>Aufrufe ab 15 Sek.</small></div><div>TikTok Ads<small>Videoaufrufe</small></div><div class="is-win">NIKKI MEDIA<small>organische Views</small></div>
+                <div>Meta Ads<small>Aufrufe ab 15 Sek.</small></div><div>TikTok Ads<small>Videoaufrufe</small></div><div class="is-win">NIKKI MEDIA<small>dein Preis</small></div>
               </div>
-              <p class="cpm__note"><b>6- bis 10-mal günstiger als Meta Ads.</b> Für 1.000 Videoaufrufe zahlst du bei Meta 30 bis 50 €, bei TikTok 15 bis 30 €, bei uns ca. 5 €.</p>
-              <p class="cpm__legend">Werte für 2026, in Euro umgerechnet. Meta: Kosten pro ThruPlay (Aufruf ab 15 Sekunden) in Märkten wie Deutschland, laut <a href="https://dynamoi.com/learn/instagram-ads/meta-ads-manager-metrics-music-campaigns" target="_blank" rel="noopener">Dynamoi</a>. TikTok: Kosten pro Videoaufruf laut <a href="https://www.mbadv.agency/tiktok-ads/metrics-and-costs" target="_blank" rel="noopener">MB Adv</a>. Werbepreise entstehen in Auktionen und schwanken nach Branche, Zielgruppe und Zeitraum. NIKKI MEDIA: Richtwert, deinen genauen Preis legen wir vor der Kampagne fest.</p>
+              <p class="cpm__note"><b>Festpreis statt Auktion.</b> Bei Meta und TikTok entscheidet die Auktion, was 1.000 Aufrufe kosten. Bei uns bekommst du nach deinem Briefing einen festen Preis pro 1.000 organische Views, schriftlich vor dem Start. <a href="#stepper">Angebot anfordern →</a></p>
+              <p class="cpm__legend">Werte für 2026, in Euro umgerechnet. Meta: Kosten pro ThruPlay (Aufruf ab 15 Sekunden) in Märkten wie Deutschland, laut <a href="https://dynamoi.com/learn/instagram-ads/meta-ads-manager-metrics-music-campaigns" target="_blank" rel="noopener">Dynamoi</a>. TikTok: Kosten pro Videoaufruf laut <a href="https://www.mbadv.agency/tiktok-ads/metrics-and-costs" target="_blank" rel="noopener">MB Adv</a>. Werbepreise entstehen in Auktionen und schwanken nach Branche, Zielgruppe und Zeitraum. NIKKI MEDIA: fester Preis pro 1.000 organische Views, den wir nach deinem Briefing vor der Kampagne festlegen.</p>
             </div>
           </div>
         </div>
@@ -1292,7 +1291,7 @@ ${AURORA}
         <div class="step__n">02</div>
         <div class="step__meta">45 Min · Videocall</div>
         <h3>Strategiegespräch</h3>
-        <p>Konkrete Beispiele, Einblick in unser Clipper-Netzwerk, passende Case Studies und ein Vorschlag für deinen CPM.</p>
+        <p>Konkrete Beispiele, Einblick in unser Clipper-Netzwerk, passende Case Studies und ein Festpreis-Angebot pro 1.000 Views.</p>
       </article>
 
       <article class="step rv" data-rv-delay="160">
@@ -1439,7 +1438,7 @@ ${articlesHtml}<section class="section section--surface" id="faq">
 
       <details class="faq__i">
         <summary class="faq__q">Gibt es eine Garantie?<span class="faq__ic" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 12 12" fill="none"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span></summary>
-        <div class="faq__a"><p>Ja, im Vertrag steht eine konkrete, garantierte Anzahl organischer Views, berechnet aus deinem CPM und deinem Budget. Unsere Clipper posten so lange, bis das Budget verbraucht ist. Das halten wir dir schriftlich fest.</p></div>
+        <div class="faq__a"><p>Ja, im Vertrag steht eine konkrete, garantierte Anzahl organischer Views, berechnet aus deinem Festpreis pro 1.000 Views und deinem Budget. Unsere Clipper posten so lange, bis das Budget verbraucht ist. Das halten wir dir schriftlich fest.</p></div>
       </details>
 
       <details class="faq__i">

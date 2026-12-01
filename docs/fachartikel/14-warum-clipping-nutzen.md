@@ -29,7 +29,7 @@ Die meisten Unternehmen im DACH-Raum nutzen Social Media noch wie vor fünf Jahr
 ## Warum Clipping und nicht nur Werbung?
 
 - **Organisch statt eingeblendet:** Ein Clip wird ausgespielt, weil Menschen ihn sehen wollen. Eine Anzeige wird ausgespielt, weil jemand bezahlt hat, und oft übersprungen.
-- **Bezahlt nach Leistung:** Bei Nikki Media zahlst du ~5 € pro 1.000 echte Views. Clips ohne Reichweite kosten nichts.
+- **Bezahlt nach Leistung:** Bei Nikki Media zahlst du einen festen Preis pro 1.000 echte Views, den wir nach deinem Briefing festlegen. Clips ohne Reichweite kosten nichts.
 - **Wirkt nach:** Virale Clips sammeln oft noch Wochen nach dem Kampagnenende Views, ohne Nachzahlung.
 - **Baut Substanz auf:** Follower, Bekanntheit und Vertrauen bleiben, wenn die Kampagne vorbei ist.
 

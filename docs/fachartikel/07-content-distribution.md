@@ -36,7 +36,7 @@ Alle vier nutzen das Hochformat 9:16. Ein guter Clip funktioniert deshalb auf al
 
 Die meisten Unternehmen verteilen auf ihren eigenen Kanälen. Das ist Distribution mit angezogener Handbremse. Der größte Hebel liegt darin, dass andere Accounts deine Inhalte posten. Genau das passiert beim Clipping: Ein Netzwerk aus Clippern veröffentlicht deine Clips über eigene Accounts, die vorher in deiner Nische aufgewärmt wurden.
 
-Bei Nikki Media umfasst dieses Netzwerk über 5.000 Cutter und Creator. Abgerechnet wird pro 1.000 Views, mit ~5 €. Wie groß so ein Netzwerk arbeitet, beschreibt [Was ist eine Clipping-Armee?](/fachartikel/clipping-armee).
+Bei Nikki Media umfasst dieses Netzwerk über 5.000 Cutter und Creator. Abgerechnet wird pro 1.000 Views, zu einem festen Preis, den wir nach deinem Briefing festlegen. Wie groß so ein Netzwerk arbeitet, beschreibt [Was ist eine Clipping-Armee?](/fachartikel/clipping-armee).
 
 ## Typische Fehler in der Content Distribution
 

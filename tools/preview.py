@@ -256,14 +256,14 @@ def seed_sql() -> tuple[str, dict[str, str]]:
 
     articles = [
         ("was-ist-clipping", "Was ist Clipping? Der Leitfaden für Marken im DACH-Raum",
-         "Clipping verwandelt langes Videomaterial in Hunderte kurze Clips. Wie das Modell funktioniert, was 1 Mio. Views kostet und worauf Marken achten sollten."),
+         "Clipping verwandelt langes Videomaterial in Hunderte kurze Clips. Wie das Modell funktioniert, wie abgerechnet wird und worauf Marken achten sollten."),
         ("clipping-agentur-vergleich", "Clipping-Agentur finden: 7 Kriterien, die wirklich zählen",
          "Abrechnung pro View, echte Zahlen aus den Plattformen, geprüfte Clipper: So vergleichst du Clipping-Agenturen in Deutschland, Österreich und der Schweiz."),
-        ("cpm-organische-reichweite", "CPM bei organischer Reichweite: warum 5 € je 1.000 Views günstig sind",
-         "Ein Vergleich mit Paid Social: Was organische Views über Clipper kosten und warum die Reichweite länger trägt."),
+        ("cpm-organische-reichweite", "CPM bei organischer Reichweite: was 1.000 Views wirklich wert sind",
+         "Ein Vergleich mit Paid Social: wie organische Views über Clipper abgerechnet werden und warum die Reichweite länger trägt."),
     ]
     body = ("Clipping ist ...\n\n## Wie funktioniert Clipping?\n\nEin Netzwerk aus Clippern schneidet dein Material.\n\n"
-            "- Rohmaterial hochladen\n- Clipper schneiden\n- Views werden gezählt\n\n## Was kostet es?\n\n1 Mio. Views kosten 5.000 €.")
+            "- Rohmaterial hochladen\n- Clipper schneiden\n- Views werden gezählt\n\n## Was kostet es?\n\nEinen festen Preis pro 1.000 Views legen wir nach deinem Briefing fest.")
     for i, (slug, title, excerpt) in enumerate(articles):
         out.append(insert("articles", {"id": f"a-{i}", "slug": slug, "title": title, "excerpt": excerpt, "body": body,
                                        "author": "Jason Azarov", "published": 1, "published_at": NOW - (i * 7 + 1) * DAY,

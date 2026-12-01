@@ -65,7 +65,7 @@ Eine berechtigte Frage: Nervt es nicht, wenn man jemanden ständig sieht? Der Un
 
 ## Was kostet Omnipräsenz?
 
-Weil bei Clipping pro 1.000 Views abgerechnet wird, ist Omnipräsenz planbar. Bei ~5 € pro 1.000 Views kostet jede einzelne Begegnung mit deiner Zielgruppe nur einen Bruchteil eines Cents. Du bezahlst nur für Views, die wirklich passiert sind.
+Weil bei Clipping pro 1.000 Views abgerechnet wird, ist Omnipräsenz planbar. Den Preis pro 1.000 Views legen wir nach deinem Briefing fest, schriftlich vor dem Start. Du bezahlst nur für Views, die wirklich passiert sind.
 
 ## Fazit
 

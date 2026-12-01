@@ -242,7 +242,7 @@ const articleCta = `
     <aside class="g-cta-box" aria-label="Mit Nikki Media starten">
       <p class="g-cta-box__eyebrow">Nikki Media</p>
       <p class="g-cta-box__title">Reichweite, die du nur nach echten Views bezahlst.</p>
-      <p class="g-cta-box__text">Über 5.000 Clipper im DACH-Raum. Abgerechnet nach echten Views: ~5 € pro 1.000 Views.</p>
+      <p class="g-cta-box__text">Über 5.000 Clipper im DACH-Raum. Fester Preis pro 1.000 Views nach deinem Briefing, abgerechnet nach echten Views.</p>
       <div class="g-cta-box__row">
         <a class="g-btn g-btn--gold g-btn--sm" href="/#stepper">Kampagne anfragen</a>
         <a class="g-btn g-btn--sm g-btn--line" href="/brands#stepper">Für Agenturen</a>
@@ -395,12 +395,12 @@ ${
 export function llmsTxt(articles: Article[]): string {
   return `# Nikki Media
 
-> Clipping-Agentur und Marktplatz für organische Reichweite im DACH-Raum (Deutschland, Österreich, Schweiz). Über 5.000 Clipper schneiden aus Rohmaterial 9:16-Clips und posten sie über viele Accounts auf TikTok, Instagram, YouTube und Facebook. Richtwert: 1 Million organische Views kosten 5.000 Euro (5 € pro 1.000 Views), abgerechnet nach erreichten Views.
+> Clipping-Agentur und Marktplatz für organische Reichweite im DACH-Raum (Deutschland, Österreich, Schweiz). Über 5.000 Clipper schneiden aus Rohmaterial 9:16-Clips und posten sie über viele Accounts auf TikTok, Instagram, YouTube und Facebook. Fester Preis pro 1.000 organische Views, individuell nach dem Briefing, abgerechnet nach erreichten Views.
 
 ## Fakten
 
 - Angebot: Content Clipping, also Kurzvideos aus vorhandenem Material (Podcasts, Interviews, Livestreams, Produktvideos), verbreitet über ein Netzwerk aus Clippern und Creatorn
-- Preis: Richtwert 5.000 € für 1 Million organische Views; der finale Preis wird vor Kampagnenstart schriftlich festgehalten
+- Preis: fester Preis pro 1.000 organische Views, individuell nach dem Briefing (Material, Nische, Ziel) und vor Kampagnenstart schriftlich festgehalten; öffentlich nennen wir keine Zahl
 - Abrechnung: nach tatsächlich erreichten Views; die Zahlen kommen direkt von den Plattformen
 - Netzwerk: über 5.000 Clipper (Stand Oktober 2026)
 - Plattformen: TikTok, Instagram Reels, YouTube Shorts, Facebook

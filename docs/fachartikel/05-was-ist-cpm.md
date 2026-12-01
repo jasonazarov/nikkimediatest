@@ -1,11 +1,11 @@
 ---
 title: Was ist CPM? Kosten pro 1.000 Views im Clipping erklärt
 slug: was-ist-cpm-clipping
-excerpt: CPM sind die Kosten pro 1.000 Views. Wir erklären die Formel, vergleichen Clipping mit Paid Ads und rechnen vor, was 1 Mio. organische Views kosten.
+excerpt: CPM sind die Kosten pro 1.000 Views. Wir erklären die Formel, vergleichen Clipping mit Paid Ads und zeigen, was in einem fairen Preis stecken sollte.
 author: Jason Azarov
 keywords: CPM, Kosten pro 1000 Views, Tausender-Kontakt-Preis, Clipping Preise, Paid Ads
 ---
-**Kurz gesagt:** CPM steht für „Cost per Mille“, also die Kosten pro 1.000 Views oder Einblendungen. Im Clipping ist der CPM die zentrale Preisgröße: Bei Nikki Media liegt er bei ~5 € pro 1.000 organische Views.
+**Kurz gesagt:** CPM steht für „Cost per Mille“, also die Kosten pro 1.000 Views oder Einblendungen. Im Clipping ist der CPM die zentrale Preisgröße. Bei Nikki Media bekommst du nach deinem Briefing einen festen Preis pro 1.000 organische Views, schriftlich vor dem Start.
 
 ## Was bedeutet CPM?
 
@@ -19,7 +19,7 @@ Umgekehrt rechnest du aus, wie viele Views ein Budget bringt: **Views = Budget �
 
 Im Clipping-Markt werden CPMs je nach Anbieter, Nische und Region sehr unterschiedlich angegeben. Entscheidend ist, was im Preis enthalten ist: nur das Posten oder die ganze Kampagne mit Schnitt, Accounts, Prüfung und Auswertung.
 
-Bei Nikki Media liegt der CPM bei **~5 € pro 1.000 Views** für Kampagnen im DACH-Raum, mit allem, was zur Kampagne gehört. Den finalen Preis halten wir vor dem Start schriftlich fest.
+Bei Nikki Media legen wir den Preis pro 1.000 Views **nach deinem Briefing** fest, für Kampagnen im DACH-Raum und mit allem, was zur Kampagne gehört. Er hängt von Material, Nische und Ziel ab und steht vor dem Start schriftlich fest.
 
 ## Clipping vs. Paid Ads: der CPM-Vergleich
 
@@ -33,7 +33,7 @@ In Branchenvergleichen werden die CPMs von Paid Social, also bezahlten Anzeigen 
 
 ## Was dein Budget bringt
 
-Bei ~5 € pro 1.000 Views wächst die Reichweite direkt mit dem Budget: doppeltes Budget, doppelte Views. Welche Reichweite zu deinem Budget passt, rechnen wir im Strategiegespräch mit dir durch: [Kampagne anfragen](/#stepper).
+Mit einem festen Preis pro 1.000 Views wächst die Reichweite direkt mit dem Budget: doppeltes Budget, doppelte Views. Welche Reichweite zu deinem Budget passt, rechnen wir im Strategiegespräch mit dir durch: [Kampagne anfragen](/#stepper).
 
 ## Was im CPM enthalten sein sollte
 
@@ -53,7 +53,7 @@ Ein CPM, der weit unter dem Markt liegt, ist oft ein Warnsignal. Gekaufte Views,
 
 ## CPM für Agenturen
 
-Agenturen kaufen Reichweite bei uns zu ~5 € pro 1.000 Views ein und verkaufen sie mit eigener Marge an ihre Kunden weiter. Die Marge legt ihr selbst fest. Zum [Formular für Agenturen](/brands#stepper).
+Agenturen kaufen Reichweite bei uns zu einem festen Preis pro 1.000 Views ein und verkaufen sie mit eigener Marge an ihre Kunden weiter. Die Marge legt ihr selbst fest. Zum [Formular für Agenturen](/brands#stepper).
 
 ## Häufige Fragen zum CPM
 

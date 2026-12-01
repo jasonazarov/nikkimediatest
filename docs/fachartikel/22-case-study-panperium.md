@@ -60,7 +60,7 @@ Jede Kampagne hat ein eigenes Budget und einen eigenen Zeitraum. Alle Zahlen auf
 
 ### Lässt sich das skalieren?
 
-Ja. Die Reichweite wächst mit dem Budget. Abgerechnet wird nach erreichten Views, bei Nikki Media mit ~5 € pro 1.000 Views.
+Ja. Die Reichweite wächst mit dem Budget. Abgerechnet wird nach erreichten Views, bei Nikki Media zu einem festen Preis pro 1.000 Views, den wir nach deinem Briefing festlegen.
 
 ## Fazit
 

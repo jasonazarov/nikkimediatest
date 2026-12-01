@@ -31,7 +31,7 @@ Diese Zahlen zeigen: Reichweite ist keine Frage der Branche. Auch Kaviar und ein
 
 ## Organische Reichweite planbar machen
 
-Organisch heißt nicht zufällig. Mit Clipping wird Reichweite zu einer Größe, die du einkaufen kannst wie Werbung, nur dass du für echte Aufmerksamkeit bezahlst und nicht für eingeblendete Anzeigen. Bei Nikki Media liegt der Preis bei ~5 € pro 1.000 Views. Welche Reichweite zu deinem Budget passt, rechnen wir im Strategiegespräch mit dir durch: [Kampagne anfragen](/#stepper).
+Organisch heißt nicht zufällig. Mit Clipping wird Reichweite zu einer Größe, die du einkaufen kannst wie Werbung, nur dass du für echte Aufmerksamkeit bezahlst und nicht für eingeblendete Anzeigen. Bei Nikki Media bekommst du dafür einen festen Preis pro 1.000 Views, nach deinem Briefing und schriftlich vor dem Start. Welche Reichweite zu deinem Budget passt, rechnen wir im Strategiegespräch mit dir durch: [Kampagne anfragen](/#stepper).
 
 Im Vertrag steht eine garantierte Anzahl organischer Views. Die Clipper posten, bis das Budget erreicht ist. Videos, die nicht laufen, kosten dich nichts.
 

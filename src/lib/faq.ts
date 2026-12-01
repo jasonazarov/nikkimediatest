@@ -9,9 +9,9 @@ import type { Env } from './types'
  * sondern verweist auf Jason. Neue Fragen also HIER ergänzen.
  *
  * Die Texte der Kunden- und Agentur-FAQ sind wörtlich von `/` und `/brands`
- * übernommen. Neu sind nur: Preis-Richtwert (Vorgabe des Auftraggebers,
- * November 2026: 1 Mio. Views = 5.000 €), Marktplatz, Investoren,
- * Personal Brands.
+ * übernommen. Neu sind nur: Preis (Vorgabe des Auftraggebers, Dezember 2026:
+ * öffentlich KEINE Zahl, nur „Festpreis pro 1.000 Views nach Briefing“),
+ * Marktplatz, Investoren, Personal Brands.
  */
 
 export type FaqAudience = 'kunden' | 'agenturen' | 'investoren' | 'personal-brands' | 'clipper' | 'creator'
@@ -26,7 +26,10 @@ export interface FaqEntry {
   on: FaqAudience[]
 }
 
-/** Preis pro einer Million Views in Euro — Richtwert für Slider und Agent. */
+/**
+ * Preis pro einer Million Views in Euro. NICHT öffentlich zeigen (Vorgabe des Auftraggebers,
+ * Dezember 2026): nur noch der Regler der abgeschalteten Gold-Seiten rechnet damit.
+ */
 export const PRICE_PER_MILLION_EUR = 5000
 
 export const FAQ: FaqEntry[] = [
@@ -40,7 +43,7 @@ export const FAQ: FaqEntry[] = [
   {
     id: 'preis',
     q: 'Was kostet eine Kampagne?',
-    a: `Unser Richtwert: 1 Million organische Views kosten ${PRICE_PER_MILLION_EUR.toLocaleString('de-DE')} €, also 5 € pro 1.000 Views. Mit dem Regler auf der Seite siehst du sofort, was deine Wunsch-Reichweite kostet. Den finalen Preis halten wir vor dem Start schriftlich fest, abgerechnet wird nur nach tatsächlich erreichten Views.`,
+    a: 'Du bekommst einen festen Preis pro 1.000 organische Views, individuell nach deinem Briefing: Er hängt von Material, Nische und Ziel ab. Wir halten ihn vor dem Start schriftlich fest, abgerechnet wird nur nach tatsächlich erreichten Views. Trag dich über das Formular ein, dann bekommst du dein Angebot.',
     keys: ['preis', 'kosten', 'kostet', 'teuer', 'euro', 'budget', 'cpm', 'tausend', 'million', 'angebot', 'abrechnung', 'bezahlen', 'zahlen', 'price'],
     on: ['kunden', 'personal-brands', 'agenturen'],
   },
@@ -96,7 +99,7 @@ export const FAQ: FaqEntry[] = [
   {
     id: 'garantie',
     q: 'Gibt es eine Garantie?',
-    a: 'Ja, im Vertrag steht eine konkrete, garantierte Anzahl organischer Views, berechnet aus deinem CPM und deinem Budget. Unsere Clipper posten so lange, bis das Budget verbraucht ist. Das halten wir dir schriftlich fest.',
+    a: 'Ja, im Vertrag steht eine konkrete, garantierte Anzahl organischer Views, berechnet aus deinem Festpreis pro 1.000 Views und deinem Budget. Unsere Clipper posten so lange, bis das Budget verbraucht ist. Das halten wir dir schriftlich fest.',
     keys: ['garantie', 'garantiert', 'sicher', 'vertrag', 'risiko', 'versprechen'],
     on: ['kunden', 'personal-brands'],
   },
@@ -159,7 +162,7 @@ export const FAQ: FaqEntry[] = [
   {
     id: 'agentur-preis',
     q: 'Wie verdienen wir als Agentur daran?',
-    a: 'Ihr verkauft Reichweite an eure Kunden, wir liefern sie zum Richtwert von 5.000 € pro Million Views. Die Differenz zu eurem Kundenpreis ist eure Marge. Konditionen für Partner mit mehreren Kunden besprechen wir persönlich.',
+    a: 'Ihr verkauft Reichweite an eure Kunden, wir liefern sie zu einem festen Preis pro 1.000 Views, den wir nach eurem Briefing festlegen. Die Differenz zu eurem Kundenpreis ist eure Marge. Konditionen für Partner mit mehreren Kunden besprechen wir persönlich.',
     keys: ['marge', 'verdienen', 'provision', 'weiterverkaufen', 'resell', 'kundenpreis', 'konditionen', 'rabatt'],
     on: ['agenturen'],
   },

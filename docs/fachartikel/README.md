@@ -6,7 +6,7 @@ Kurzfassung 110–165 Zeichen, mind. 600 Wörter, mind. zwei „## “, Zahlen, 
 Keine langen Gedankenstriche im Text.
 
 **Vorgaben des Auftraggebers für alle Artikel:**
-- Preis nur als „~5 € pro 1.000 Views“, keine hochgerechneten Summen (keine „1 Mio. = 5.000 €“).
+- Preis NIE als Zahl (Vorgabe des Auftraggebers, Dezember 2026): nur „fester Preis pro 1.000 Views, den wir nach deinem Briefing festlegen“, abgerechnet nach echten Views. Keine Rechenbeispiele, aus denen sich unser Preis ergibt. Marktpreise von Meta oder TikTok dürfen stehen.
 - Verdienst der Clipper nie beziffern: Gute Clipper sind am Erfolg der Kampagnen beteiligt, die Nikki Media gewinnt.
 - Omnipräsenz ist genauso wichtig wie Reichweite: Begriff und Hebelwirkung erklären.
 - Schlechter Content ist nicht clipbar: Kein Artikel darf behaupten, Distribution ersetze guten Content.

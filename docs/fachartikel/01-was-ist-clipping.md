@@ -5,7 +5,7 @@ excerpt: Clipping macht aus langen Videos hunderte Kurzclips, die viele Accounts
 author: Jason Azarov
 keywords: Clipping, Content Clipping, Clipper, Kurzvideos, Content Repurposing
 ---
-**Kurz gesagt:** Clipping bedeutet, aus vorhandenem Videomaterial viele kurze Clips im Hochformat zu schneiden und sie über ein Netzwerk aus vielen Accounts gleichzeitig auf Instagram, TikTok, YouTube und Facebook zu posten. Bezahlt wird nicht pro Video, sondern pro erreichter Reichweite, bei Nikki Media mit ~5 € pro 1.000 Views.
+**Kurz gesagt:** Clipping bedeutet, aus vorhandenem Videomaterial viele kurze Clips im Hochformat zu schneiden und sie über ein Netzwerk aus vielen Accounts gleichzeitig auf Instagram, TikTok, YouTube und Facebook zu posten. Bezahlt wird nicht pro Video, sondern pro erreichter Reichweite, bei Nikki Media zu einem festen Preis pro 1.000 Views, den wir nach deinem Briefing festlegen.
 
 ## Was bedeutet Clipping genau?
 
@@ -50,7 +50,7 @@ Ein paar Beispiele aus unseren Kampagnen, die auf der Startseite als [Case Studi
 
 ## Was kostet Clipping?
 
-Abgerechnet wird über den CPM, also den Preis pro 1.000 Views. Bei Nikki Media liegt der Preis bei ~5 € pro 1.000 Views. Im Vertrag steht eine garantierte Anzahl Views, die aus Budget und CPM berechnet wird. Clips ohne Views kosten nichts. Wie sich das mit Werbeanzeigen vergleicht, erklärt der Artikel [Was ist CPM?](/fachartikel/was-ist-cpm-clipping).
+Abgerechnet wird über den CPM, also den Preis pro 1.000 Views. Bei Nikki Media legen wir ihn nach deinem Briefing fest, schriftlich vor dem Start. Im Vertrag steht eine garantierte Anzahl Views, die aus Budget und CPM berechnet wird. Clips ohne Views kosten nichts. Wie sich das mit Werbeanzeigen vergleicht, erklärt der Artikel [Was ist CPM?](/fachartikel/was-ist-cpm-clipping).
 
 ## Woran erkennt man seriöses Clipping?
 

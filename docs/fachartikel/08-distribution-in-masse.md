@@ -44,7 +44,7 @@ Distribution in Masse hat eine Kehrseite. Wer tausende Clips ohne Prüfung verte
 
 ## Was kostet Distribution in Masse?
 
-Weil nicht pro Clip, sondern pro 1.000 Views bezahlt wird, steigen die Kosten nicht mit der Zahl der Clips, sondern mit der erreichten Reichweite. Bei ~5 € pro 1.000 Views zahlst du für Aufmerksamkeit, nicht für Produktion.
+Weil nicht pro Clip, sondern pro 1.000 Views bezahlt wird, steigen die Kosten nicht mit der Zahl der Clips, sondern mit der erreichten Reichweite. Mit einem festen Preis pro 1.000 Views zahlst du für Aufmerksamkeit, nicht für Produktion.
 
 Clips, die keine Reichweite bringen, kosten nichts. Das ist der große Vorteil gegenüber Produktionsbudgets, bei denen jedes Video bezahlt wird, egal wie es läuft.
 

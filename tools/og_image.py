@@ -90,7 +90,7 @@ def og() -> Image.Image:
 
     # Kennzahlen-Pillen
     x = 72
-    for label in ["5.000+ Clipper", "1 Mio. Views = 5.000 €", "TikTok · Instagram · YouTube"]:
+    for label in ["5.000+ Clipper", "Festpreis nach Briefing", "TikTok · Instagram · YouTube"]:
         f = font("medium", 26)
         w = d.textlength(label, font=f)
         d.rounded_rectangle((x, 448, x + w + 44, 504), radius=28, fill=(255, 255, 255, 14), outline=(47, 224, 140, 90), width=2)

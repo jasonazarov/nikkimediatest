@@ -7,7 +7,7 @@
  *           (hreflang de-DE / de-AT / de-CH, `areaServed`, Sprache de)
  *        2. Generative Engine Optimization: ChatGPT, Perplexity, Google AI
  *           Overviews & Co. zitieren Seiten mit klarer Entität (Organization),
- *           Fakten (Preis, Netzwerk), FAQ und Autor. Dazu /llms.txt und
+ *           Fakten (Netzwerk; Preis nur „nach Briefing“), FAQ und Autor. Dazu /llms.txt und
  *           ausdrücklich erlaubte KI-Crawler in /robots.txt (routes/public.ts).
  *
  * Geprüft wird das mit `python3 tools/seo_audit.py`.
@@ -17,12 +17,13 @@
  * ganzen DACH-Raum gedacht ist, statt nur für Deutschland.
  */
 import { jsonScript } from './layout'
-import { faqFor, PRICE_PER_MILLION_EUR, type FaqAudience } from '../lib/faq'
+import { faqFor, type FaqAudience } from '../lib/faq'
 
 export const SITE = 'https://nikkimedia.co'
 
 /** Vorschaubild für geteilte Links (1200 × 630, erzeugt von tools/og_image.py). */
-export const OG_IMAGE = `${SITE}/img/og/nikki-media.png`
+/** `?v=2`: neues Bild ohne Preis (Dezember 2026); die Zahl zwingt WhatsApp, LinkedIn & Co., es neu zu laden. */
+export const OG_IMAGE = `${SITE}/img/og/nikki-media.png?v=2`
 
 const attr = (v: string) => v.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;')
 
@@ -92,7 +93,10 @@ export const ORGANIZATION = {
   ],
 }
 
-/** Die Leistung „Clipping“ mit Richtpreis: eine Zahl, die KI-Assistenten zitieren können. */
+/**
+ * Die Leistung „Clipping“. OHNE Preis (Vorgabe des Auftraggebers, Dezember 2026: der Preis wird
+ * öffentlich nicht genannt, auch nicht für Suchmaschinen und KI-Assistenten).
+ */
 export function clippingService(name: string, description: string, audience: string) {
   return {
     '@type': 'Service',
@@ -105,15 +109,7 @@ export function clippingService(name: string, description: string, audience: str
     audience: { '@type': 'BusinessAudience', audienceType: audience },
     offers: {
       '@type': 'Offer',
-      priceCurrency: 'EUR',
-      price: PRICE_PER_MILLION_EUR,
-      priceSpecification: {
-        '@type': 'UnitPriceSpecification',
-        price: PRICE_PER_MILLION_EUR,
-        priceCurrency: 'EUR',
-        referenceQuantity: { '@type': 'QuantitativeValue', value: 1_000_000, unitText: 'Views' },
-      },
-      description: 'Richtwert: 1 Million organische Views kosten 5.000 €. Abgerechnet wird nach erreichten Views.',
+      description: 'Fester Preis pro 1.000 organische Views, individuell nach dem Briefing und vor dem Start schriftlich festgehalten. Abgerechnet wird nach erreichten Views.',
     },
   }
 }

@@ -655,6 +655,10 @@ ul { margin: 0; padding: 0; list-style: none; }
 .vs__row--win { background: rgba(var(--brand-rgb), .12); border-color: rgba(var(--brand-light-rgb), .3); }
 .vs__row--win .vs__bar i { background: linear-gradient(90deg, var(--brand-2), var(--brand-light)); }
 .vs__val { font-family: var(--font-display); font-weight: 700; font-size: 1rem; font-variant-numeric: tabular-nums; }
+/* Preis nicht öffentlich (Vorgabe des Auftraggebers, Dezember 2026): Zeile „Nikki Media“ ohne Zahl, führt zum Formular. */
+.vs__row--ask { text-decoration: none; color: inherit; transition: border-color .2s ease, background .2s ease; }
+.vs__row--ask:hover { border-color: rgba(var(--brand-light-rgb), .6); background: rgba(var(--brand-rgb), .18); }
+.vs__ask { grid-column: 2 / -1; justify-self: end; font-family: var(--font-display); font-weight: 700; font-size: .95rem; color: var(--brand-light); text-align: right; }
 @media (max-width: 560px) { .vs__row { grid-template-columns: 92px 1fr auto; gap: 11px; padding: 13px 14px; } }
 
 /* ==========================================================================
@@ -700,6 +704,15 @@ ul { margin: 0; padding: 0; list-style: none; }
 .cpm__bar i { display: block; width: 100%; border-radius: 7px 7px 0 0; background: linear-gradient(180deg, #42514a, #2a342f); height: 0; transition: height 1.2s cubic-bezier(.2, .7, .2, 1); }
 .cpm__bar--win i { background: linear-gradient(180deg, var(--brand-2), var(--brand) 70%, #20aa67); box-shadow: 0 0 30px rgba(var(--brand-rgb), .45); }
 .cpm__bar--win span { color: var(--brand-light); }
+/* Unser Balken ohne Zahl: gestrichelter Platzhalter „nach Briefing“ (Preis nicht öffentlich, Dezember 2026). */
+.cpm__bar--ask em {
+  display: grid; place-items: center; width: 100%; min-height: 62px; padding: 8px 4px; box-sizing: border-box;
+  border: 1.5px dashed rgba(var(--brand-light-rgb), .7); border-bottom: 0; border-radius: 7px 7px 0 0;
+  background: rgba(var(--brand-rgb), .1); color: var(--brand-light);
+  font-style: normal; font-size: .7rem; font-weight: 700; line-height: 1.25; text-align: center;
+}
+.cpm__note a { color: var(--brand-light); font-weight: 700; text-decoration: none; white-space: nowrap; }
+.cpm__note a:hover { text-decoration: underline; }
 .cpm__bar i[style*="--range"] { background: linear-gradient(180deg, rgba(255, 255, 255, .2) 0 var(--range), #42514a var(--range), #2a342f); }
 .cpm__note b { color: var(--brand-light); }
 .cpm__labels { display: flex; gap: 22px; margin-top: 11px; padding-left: 52px; }

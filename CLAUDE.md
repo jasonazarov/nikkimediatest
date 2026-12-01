@@ -405,7 +405,7 @@ Die Formulare sind KEINE Kopien: `leadStepper`/`leadLoadscreen` stehen in `landi
 Gold-Seiten rendern dieselben Funktionen. Wer ein Formular ändert, ändert es überall.
 
 Der Hero jeder Gold-Seite ist ein Dashboard mit **Views-Regler** (1 bis 50 Mio.).
-Preis: `PRICE_PER_MILLION_EUR` in `src/lib/faq.ts` (5.000 € je Mio. Views). Die Kurve
+Preis: `PRICE_PER_MILLION_EUR` in `src/lib/faq.ts` (5.000 € je Mio. Views, seit Dezember 2026 nirgends öffentlich). Die Kurve
 rechnen `reachChart()` (Server) und `gold.js` (Browser) mit derselben Formel.
 
 **FAQ-Agent** (`src/lib/faq.ts`, `public/assets/agent.js`, `POST /api/agent/faq`): Eine
@@ -642,7 +642,7 @@ Routen, APIs, Formularfeldern oder Abläufen; `python3 tools/guard.py` beweist d
 - **Links in Fachartikeln führen direkt zum passenden Formular** (Vorgabe des Auftraggebers): Kunden → `/#stepper`,
   Clipper → `/clipper#stepper`, Creator mit Kampagne → `/creator#stepper`, Agenturen mit Kunden → `/brands#stepper`.
   Dasselbe im Kasten am Ende jedes Artikels (`articleCta` in `gold-articles.ts`). Inhaltliche Vorgaben für alle
-  Fachartikel stehen in `docs/fachartikel/README.md` (Preis nur „~5 € pro 1.000 Views“, Aufwärmen der Accounts
+  Fachartikel stehen in `docs/fachartikel/README.md` (Preis NIE als Zahl, nur „Festpreis nach Briefing“, Aufwärmen der Accounts
   7 Tage, keine Vorerfahrung nötig, Clipper-Preis je nach Resultat und Zuverlässigkeit).
 - **Fachartikel live einspielen:** am Ende von `scripts/live-bringen.sh` per **Abgleich**
   (`node scripts/fachartikel-import.mjs --abgleich`; Vorgabe des Auftraggebers, November 2026: nicht bei jedem
@@ -687,13 +687,20 @@ Routen, APIs, Formularfeldern oder Abläufen; `python3 tools/guard.py` beweist d
   Preisstaffel): seine Kampagne, Rohmaterial ansehen; rechts Fertiges Video hochladen; ohne Zuweisung nur
   `ASSIGN_HEADLINE` (`data-assign-headline`). Admin (englisch): Teams, offene Buchungen, Leads; rechts New campaign
   (`/admin/projekte#neu` öffnet den Dialog). Die früheren Schnellzugriff-Leisten stecken jetzt in den Kacheln.
-- **Preisvergleich auf der Startseite** (Entscheidung des Auftraggebers, November 2026, per Screenshot freigegeben):
-  Basis sind Videoaufrufe, nicht Werbeeinblendungen. Preisgrafik (Karte „01“ in „Warum Clipping“): Meta Ads 30–50 €
-  pro 1.000 Aufrufe ab 15 Sekunden, TikTok Ads 15–30 € pro 1.000 Videoaufrufe, NIKKI MEDIA ca. 5 €; Kasten
-  „6- bis 10-mal günstiger als Meta Ads“. Rechenbeispiel in „Das Problem“: Videoaufrufe für 1.000 € (Meta ≈ 20.000–33.000,
-  TikTok ≈ 33.000–67.000, Nikki Media ≈ 200.000). Die Werte entsprechen den Angaben des Wettbewerbers Ombrie; als
-  Quellen stehen auf der Seite bewusst die unabhängigen Spannen von Dynamoi (Meta, Kosten pro ThruPlay) und MB Adv
-  (TikTok, Kosten pro Videoaufruf), in denen sie liegen. Ombrie wird nicht genannt. Nicht „bis 50× günstiger“ schreiben.
+- **Preisvergleich auf der Startseite** (Entscheidung des Auftraggebers, November 2026; seit Dezember 2026 OHNE unseren
+  Preis, siehe nächster Punkt): Basis sind Videoaufrufe, nicht Werbeeinblendungen. Preisgrafik (Karte „01“ in „Warum
+  Clipping“): Meta Ads 30–50 € pro 1.000 Aufrufe ab 15 Sekunden, TikTok Ads 15–30 € pro 1.000 Videoaufrufe, NIKKI MEDIA
+  als gestrichelter Platzhalter „Festpreis nach Briefing“ (`.cpm__bar--ask`), Kasten „Festpreis statt Auktion“.
+  Rechenbeispiel in „Das Problem“: Videoaufrufe für 1.000 € (Meta ≈ 20.000–33.000, TikTok ≈ 33.000–67.000), Zeile
+  Nikki Media ohne Zahl, führt zum Formular (`.vs__row--ask`). Die Marktwerte entsprechen den Angaben des Wettbewerbers
+  Ombrie; als Quellen stehen bewusst die unabhängigen Spannen von Dynamoi (Meta, Kosten pro ThruPlay) und MB Adv
+  (TikTok, Kosten pro Videoaufruf). Ombrie wird nicht genannt.
+- **Unser Preis wird öffentlich NICHT genannt** (Vorgabe des Auftraggebers, Dezember 2026, „Vorschlag 1“): auf allen
+  öffentlichen Seiten, in Fachartikeln, FAQ, Chat-Assistent, Suchmaschinen-Daten (`clippingService` ohne `price`),
+  `/llms.txt` und Vorschaubild (`tools/og_image.py`, `OG_IMAGE` mit `?v=2`) nur „fester Preis pro 1.000 Views, nach
+  deinem Briefing, schriftlich vor dem Start“, abgerechnet nach echten Views. Keine Zahl, kein „ca. 5 €“, kein „x-mal
+  günstiger“ und kein Rechenbeispiel, aus dem sich unser Preis ergibt. Marktpreise von Meta und TikTok dürfen stehen.
+  Die Dashboards (Kunde, Agentur, Push-Angebote, „Preise & Marge“) zeigen den Preis weiter, dort ist er Teil des Auftrags.
 - **Use Cases auf TikTok** (Vorgabe des Auftraggebers, November 2026, per lokaler Demo freigegeben): Omid Mouazzen
   (YouTube „Hypercars & Lifestyle“, Clipping-Account @nikkiclips1, 1,3 Mio. Views in 8 Tagen) und Islam Dulatov
   (UFC-Kämpfer, Clipping-Account @kavkazkibiror, 1 Mio. Views). Je eine Case-Study-Karte auf der Startseite mit drei
